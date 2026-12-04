@@ -17,10 +17,6 @@ A privacy-first Android app that reads **transactional SMS** on your phone and t
 - **No internet permission** — the app cannot send data off the device
 - Transactions are stored locally (Room DB); you can delete them from the app
 
-## Screenshots
-
-_Screenshots coming soon._
-
 ## Tech stack
 
 - Kotlin + Jetpack Compose (Material 3)
