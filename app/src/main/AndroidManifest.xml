@@ -2,8 +2,16 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!--
+      Privacy model of this app:
+      - READ_SMS is the ONLY sensitive permission; SMS never leaves the device.
+      - Deliberately NO android.permission.INTERNET: the OS makes it impossible
+        for this app to open sockets, so data cannot be transmitted anywhere.
+    -->
+    <uses-permission android:name="android.permission.READ_SMS" />
+
     <application
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
         android:icon="@mipmap/ic_launcher"
