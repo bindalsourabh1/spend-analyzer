@@ -51,4 +51,4 @@ Unit tests:
 
 ## License
 
-Personal / educational use for now. Add a license if you open-source this publicly.
+[MIT](LICENSE)
